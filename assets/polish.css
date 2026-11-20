@@ -242,12 +242,17 @@ tbody tr:hover td {
 .site-footer {
   background: linear-gradient(180deg, #112d32, #0d2327);
 }
-.footer-links a {
+.footer-links a,
+.footer-links p {
+  display: inline-block;
   transition:
     color 0.2s,
     transform 0.25s var(--ease);
 }
-.footer-links a:hover {
+
+.footer-links a:hover,
+.footer-links p:hover {
+  color: white;
   transform: translateX(4px);
 }
 

@@ -754,14 +754,19 @@ tr:last-child td {
   display: grid;
   gap: 11px;
 }
+
 .footer-links a,
-.footer-links span {
+.footer-links span,
+.footer-links p {
   color: #b4c8c2;
   font-size: 0.88rem;
+  margin: 0;
 }
+
 .footer-links a:hover {
   color: white;
 }
+
 .footer-bottom {
   border-top: 1px solid #34504e;
   margin-top: 45px;
